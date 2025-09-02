@@ -17,6 +17,8 @@ const Header: React.FC<HeaderProps> = ({ onLogout, isAuthenticated }) => {
   const [searchTerm, setSearchTerm] = useState("");
   const navigate = useNavigate();
 
+  console.log(isAuthenticated);
+
   return (
     <header className="w-full border-b border-gray-200 px-4 py-3 flex justify-between items-center sticky top-0 bg-white z-50">
       <div className="text-xl font-bold text-gray-900">CrowdReviews</div>

@@ -1,14 +1,14 @@
 // src/pages/Home.tsx
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-// import { posts } from "../data/post";
+import { posts } from "../data/post";
 import Sidebar from "./Sidebar";
 import { MdOutlineArrowRightAlt } from "react-icons/md";
 import type { Post } from "../types/types";
 
 const Home = () => {
   const [search, setSearch] = useState("");
-  const [posts, setPosts] = useState<Post>([]);
+  // const [posts, setPosts] = useState<Post>([]);
 
   // const blogs = posts.filter(
   //   (post) =>
@@ -17,21 +17,21 @@ const Home = () => {
   //     post.tags.some((tag) => tag.toLowerCase().includes(search.toLowerCase()))
   // );
 
-  const fetchBlogs = async () => {
-    await fetch("http://localhost:5000/api/posts")
-      .then((res) => res.json())
-      .then((data) => {
-        setPosts(data); // NOT data.data
-      })
-      .catch((error) => {
-        console.error("Failed to fetch posts:", error);
-      });
-  };
+  // const fetchBlogs = async () => {
+  //   await fetch("http://localhost:5000/api/posts")
+  //     .then((res) => res.json())
+  //     .then((data) => {
+  //       setPosts(data); // NOT data.data
+  //     })
+  //     .catch((error) => {
+  //       console.error("Failed to fetch posts:", error);
+  //     });
+  // };
 
   useEffect(() => {
-    fetchBlogs();
+    // fetchBlogs();
   }, []); // Only run once on component mount
-  console.log(posts);
+
   return (
     <div className="max-w-6xl mx-auto flex gap-5 py-8 px-4">
       <main className="flex-1">
